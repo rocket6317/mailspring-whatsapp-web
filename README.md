@@ -33,6 +33,8 @@ matching the built-in F5 sync action.
 5. Fully quit and reopen Mailspring.
 6. Select the WhatsApp icon beside Compose and log in using the QR code.
 
+Tested with Mailspring 1.25.0 on macOS.
+
 ## How Persistence Works
 
 The embedded webview uses Electron's local persistent partition:
